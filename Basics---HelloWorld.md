@@ -20,8 +20,8 @@ int main() {
 ```
 You can check if everything is alright running
 ```
-$ gcc -o sum_test sum_test.c -lcunit                                                                                 
-$ ./sum_test 
+$ gcc -o sum_test sum_test.c -lcunit
+$ ./sum_test
 
      CUnit - A unit testing framework for C - Version 2.1-2
      http://cunit.sourceforge.net/
@@ -73,7 +73,7 @@ int sum(int a, int b){
 ```
 Remember to add `#include "sum.c"` in `sum_test.c` and run your tests again.
 ```bash
-$ ./sum_test                                                                                                         
+$ ./sum_test
 
      CUnit - A unit testing framework for C - Version 2.1-2
      http://cunit.sourceforge.net/
