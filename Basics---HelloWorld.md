@@ -35,7 +35,7 @@ Run Summary:    Type  Total    Ran Passed Failed Inactive
 
 Elapsed time =    0.000 seconds
 ```
-We are going to have only one suite and one test case and it will check if we are getting the right sum[1]. 
+We are going to have only one suite and one test case which will check if we are getting the right sum[1]. 
 ```c
 void sum_test() {
   // Check if first param matches with second[2]
@@ -65,7 +65,7 @@ if (NULL == CU_add_test(pSuite, "sum_test", sum_test)) {
 ```
 If you try to compile this, it'll fail, because we don't have a method `sum()`, but don't worry because that's how TDD works[3]. Just to make sure that everything is ok, you can comment the lines that contain `sum()` and check the output of run summary.
 
-Now it's when you really start to code. Create a file `sum.c` and write your `sum()`.
+Now it's when you'll really start to code. First, create a file `sum.c` and then write your `sum()`.
 ```c
 int sum(int a, int b){
   return a + b;
@@ -89,9 +89,9 @@ Run Summary:    Type  Total    Ran Passed Failed Inactive
 
 Elapsed time =    0.000 seconds
 ```
-Using TDD your flow will always look like `write test - what it fail - make it pass`, but don't try to make all the test cases on beginning, TDD uses baby steps[4]. You can check how it'll look in the end [here](https://github.com/marinalimeira/tdd-with-cunit/tree/master/sum).
+Using TDD your flow will always look like `write test - watch it fail - make it pass`, but don't try to make all the test cases on beginning, TDD uses baby steps[4]. You can check how this test case it'll look in the end [here](https://github.com/marinalimeira/tdd-with-cunit/tree/master/sum).
 
-[1] You can search about "[happy path](https://en.wikipedia.org/wiki/Happy_path)" and "sad path" on TDD if you want to get a bigger coverage.
+[1] You can search about "[happy path](https://en.wikipedia.org/wiki/Happy_path)" and "sad path" on TDD if you want to get a better coverage.
 [2] Get more assertions on [CUnit Docs](http://cunit.sourceforge.net/doc/writing_tests.html#tests)
 [3] [Test-driven development cycle](https://en.wikipedia.org/wiki/Test-driven_development#Test-driven_development_cycle)
 [4] [How baby are your baby-steps in TDD?](http://programmers.stackexchange.com/a/109998)
